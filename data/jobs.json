@@ -2,6 +2,22 @@
  "baseline_date": "2026-10-10",
  "jobs": [
   {
+   "id": "c039e7f63fd54334",
+   "company_id": "seek",
+   "company": "SEEK",
+   "sector": "Australian Software / Scale-ups",
+   "title": "Associate Security Engineer - Pentesting",
+   "url": "https://jobs.smartrecruiters.com/seek/744000164224389",
+   "location": "Cremorne, Victoria, Australia",
+   "level": "Early career",
+   "category": "Infra/Cloud/Security",
+   "posted_at": "2026-11-30",
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "missed_runs": 0,
+   "closed": false
+  },
+  {
    "id": "ea91ab11fb638d7f",
    "company_id": "imc-trading",
    "company": "IMC Trading",
@@ -176,7 +192,7 @@
    "category": "ML/AI",
    "posted_at": "2026-08-24",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -210,7 +226,7 @@
    "category": "Software",
    "posted_at": "2026-06-30",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -227,7 +243,7 @@
    "category": "Software",
    "posted_at": "2026-03-30",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -244,7 +260,7 @@
    "category": "Software",
    "posted_at": "2026-06-30",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -278,7 +294,7 @@
    "category": "Software",
    "posted_at": "2026-05-14",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -312,7 +328,7 @@
    "category": "ML/AI",
    "posted_at": "2026-06-23",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -329,7 +345,7 @@
    "category": "ML/AI",
    "posted_at": "2026-06-26",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -1211,5 +1227,5 @@
    "reason": "Not tracked yet (needs an Anthropic API key)"
   }
  ],
- "updated_at": "2026-11-30T12:50+11:00"
+ "updated_at": "2026-12-01T20:18+11:00"
 }
