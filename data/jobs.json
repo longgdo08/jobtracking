@@ -13,7 +13,7 @@
    "category": "Infra/Cloud/Security",
    "posted_at": "2026-11-30",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "missed_runs": 0,
    "closed": false
   },
@@ -192,7 +192,7 @@
    "category": "ML/AI",
    "posted_at": "2026-08-24",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -226,7 +226,7 @@
    "category": "Software",
    "posted_at": "2026-06-30",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -243,7 +243,7 @@
    "category": "Software",
    "posted_at": "2026-03-30",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -260,7 +260,7 @@
    "category": "Software",
    "posted_at": "2026-06-30",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -294,7 +294,7 @@
    "category": "Software",
    "posted_at": "2026-05-14",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -328,7 +328,7 @@
    "category": "ML/AI",
    "posted_at": "2026-06-23",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -345,7 +345,7 @@
    "category": "ML/AI",
    "posted_at": "2026-06-26",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-04",
    "missed_runs": 0,
    "closed": false,
    "initial": true
@@ -1227,5 +1227,5 @@
    "reason": "Not tracked yet (needs an Anthropic API key)"
   }
  ],
- "updated_at": "2026-12-03T02:59+11:00"
+ "updated_at": "2026-12-04T07:28+11:00"
 }
